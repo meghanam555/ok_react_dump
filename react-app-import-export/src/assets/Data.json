@@ -1,0 +1,9 @@
+{
+    "products":[{
+        "name":"trousers",
+        "brand":"H&M"
+    },{
+        "name":"jeans",
+        "brand":"Levis"
+    }]
+}
